@@ -11,12 +11,12 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@babel/core": "^7.10.5",
+    "@babel/core": "^7.29.6",
     "@babel/preset-env": "^7.10.4",
     "@babel/preset-react": "^7.10.4",
     "babel-loader": "^8.1.0",
     "svg-inline-loader": "^0.8.2",
-    "webpack-dev-server": "^3.11.0"
+    "webpack-dev-server": "^5.2.6"
   },
   "dependencies": {
     "babel-eslint": "^10.1.0",
